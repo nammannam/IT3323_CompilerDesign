@@ -1,0 +1,5 @@
+PROGRAM TestIdentTooLong;
+VAR ThisIsAVeryLongIdentifierNameThatExceedsTheMaximumLength: INTEGER;
+BEGIN
+  ThisIsAVeryLongIdentifierNameThatExceedsTheMaximumLength := 100;
+END.
